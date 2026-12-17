@@ -1,0 +1,313 @@
+{
+  "trained_at_utc": "2026-12-17T17:56:27.384061+00:00",
+  "random_state": 42,
+  "test_size": 0.2,
+  "dataset": {
+    "name": "Phishing Email Detection Dataset (Phishing_Email.csv)",
+    "source_url": "https://www.kaggle.com/datasets/subhajournal/phishingemails",
+    "mirror_url": "https://huggingface.co/datasets/zefang-liu/phishing-email-dataset",
+    "license": "GNU Lesser General Public License v3.0 (LGPL-3.0)",
+    "stats": {
+      "raw_rows": 18650,
+      "raw_label_counts": {
+        "Safe Email": 11322,
+        "Phishing Email": 7328
+      },
+      "null_text_rows": 16,
+      "null_label_rows": 0,
+      "whitespace_only_rows": 3,
+      "literal_empty_rows": 533,
+      "empty_after_cleaning_rows": 0,
+      "unknown_label_rows": 0,
+      "conflicting_rows_removed": 0,
+      "duplicate_rows_removed": 585,
+      "cleaned_rows": 17513,
+      "final_label_counts": {
+        "Safe Email": 10977,
+        "Phishing Email": 6536
+      },
+      "legitimate_count": 10977,
+      "phishing_count": 6536,
+      "avg_char_length": 1818.5,
+      "median_word_count": 167
+    },
+    "train_samples": 14010,
+    "test_samples": 3503,
+    "train_label_distribution": {
+      "Safe Email": 8781,
+      "Phishing Email": 5229
+    },
+    "test_label_distribution": {
+      "Safe Email": 2196,
+      "Phishing Email": 1307
+    }
+  },
+  "selected_model": {
+    "model_key": "logistic_regression",
+    "model_name": "Logistic Regression",
+    "tfidf_config": {
+      "config_name": "Unigrams + Bigrams (1,2) | max=15k | min_df=2",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "max_features": 15000,
+      "min_df": 2,
+      "vocabulary_size": 15000
+    },
+    "metrics": {
+      "accuracy": 0.9823,
+      "precision": 0.9829,
+      "recall": 0.9694,
+      "f1_score": 0.9761,
+      "confusion_matrix": [
+        [
+          2174,
+          22
+        ],
+        [
+          40,
+          1267
+        ]
+      ],
+      "classification_report": {
+        "Safe Email": {
+          "precision": 0.98193315266486,
+          "recall": 0.9899817850637522,
+          "f1-score": 0.9859410430839002,
+          "support": 2196.0
+        },
+        "Phishing Email": {
+          "precision": 0.9829325058184639,
+          "recall": 0.9693955623565417,
+          "f1-score": 0.9761171032357473,
+          "support": 1307.0
+        },
+        "accuracy": 0.9823008849557522,
+        "macro avg": {
+          "precision": 0.982432829241662,
+          "recall": 0.9796886737101469,
+          "f1-score": 0.9810290731598237,
+          "support": 3503.0
+        },
+        "weighted avg": {
+          "precision": 0.9823060200847175,
+          "recall": 0.9823008849557522,
+          "f1-score": 0.9822756450303645,
+          "support": 3503.0
+        }
+      },
+      "roc_auc": 0.9979
+    }
+  },
+  "model_comparison": [
+    {
+      "model_key": "logistic_regression",
+      "model_name": "Logistic Regression",
+      "tfidf_config": {
+        "config_name": "Unigrams + Bigrams (1,2) | max=15k | min_df=2",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "max_features": 15000,
+        "min_df": 2,
+        "vocabulary_size": 15000
+      },
+      "metrics": {
+        "accuracy": 0.9823,
+        "precision": 0.9829,
+        "recall": 0.9694,
+        "f1_score": 0.9761,
+        "confusion_matrix": [
+          [
+            2174,
+            22
+          ],
+          [
+            40,
+            1267
+          ]
+        ],
+        "classification_report": {
+          "Safe Email": {
+            "precision": 0.98193315266486,
+            "recall": 0.9899817850637522,
+            "f1-score": 0.9859410430839002,
+            "support": 2196.0
+          },
+          "Phishing Email": {
+            "precision": 0.9829325058184639,
+            "recall": 0.9693955623565417,
+            "f1-score": 0.9761171032357473,
+            "support": 1307.0
+          },
+          "accuracy": 0.9823008849557522,
+          "macro avg": {
+            "precision": 0.982432829241662,
+            "recall": 0.9796886737101469,
+            "f1-score": 0.9810290731598237,
+            "support": 3503.0
+          },
+          "weighted avg": {
+            "precision": 0.9823060200847175,
+            "recall": 0.9823008849557522,
+            "f1-score": 0.9822756450303645,
+            "support": 3503.0
+          }
+        },
+        "roc_auc": 0.9979
+      }
+    },
+    {
+      "model_key": "multinomial_nb",
+      "model_name": "Multinomial Naive Bayes",
+      "tfidf_config": {
+        "config_name": "Unigrams + Bigrams (1,2) | max=15k | min_df=2",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "max_features": 15000,
+        "min_df": 2,
+        "vocabulary_size": 15000
+      },
+      "metrics": {
+        "accuracy": 0.9757,
+        "precision": 0.9834,
+        "recall": 0.951,
+        "f1_score": 0.9669,
+        "confusion_matrix": [
+          [
+            2175,
+            21
+          ],
+          [
+            64,
+            1243
+          ]
+        ],
+        "classification_report": {
+          "Safe Email": {
+            "precision": 0.9714158106297455,
+            "recall": 0.9904371584699454,
+            "f1-score": 0.9808342728297632,
+            "support": 2196.0
+          },
+          "Phishing Email": {
+            "precision": 0.9833860759493671,
+            "recall": 0.9510328997704667,
+            "f1-score": 0.9669389342668222,
+            "support": 1307.0
+          },
+          "accuracy": 0.9757350842135313,
+          "macro avg": {
+            "precision": 0.9774009432895563,
+            "recall": 0.970735029120206,
+            "f1-score": 0.9738866035482927,
+            "support": 3503.0
+          },
+          "weighted avg": {
+            "precision": 0.9758820215269037,
+            "recall": 0.9757350842135313,
+            "f1-score": 0.9756498002343411,
+            "support": 3503.0
+          }
+        },
+        "roc_auc": 0.9969
+      }
+    }
+  ],
+  "tfidf_experiments": [
+    {
+      "model_key": "logistic_regression",
+      "model_name": "Logistic Regression",
+      "config_name": "Unigrams (1,1) | max=10k | min_df=2",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "max_features": 10000,
+      "min_df": 2,
+      "cv_accuracy": 0.9816,
+      "cv_precision": 0.9796,
+      "cv_recall": 0.9709,
+      "cv_f1": 0.9752
+    },
+    {
+      "model_key": "logistic_regression",
+      "model_name": "Logistic Regression",
+      "config_name": "Unigrams + Bigrams (1,2) | max=15k | min_df=2",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "max_features": 15000,
+      "min_df": 2,
+      "cv_accuracy": 0.9823,
+      "cv_precision": 0.9798,
+      "cv_recall": 0.9727,
+      "cv_f1": 0.9762
+    },
+    {
+      "model_key": "logistic_regression",
+      "model_name": "Logistic Regression",
+      "config_name": "Unigrams + Bigrams (1,2) | max=25k | min_df=3",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "max_features": 25000,
+      "min_df": 3,
+      "cv_accuracy": 0.9821,
+      "cv_precision": 0.9802,
+      "cv_recall": 0.9717,
+      "cv_f1": 0.9759
+    },
+    {
+      "model_key": "multinomial_nb",
+      "model_name": "Multinomial Naive Bayes",
+      "config_name": "Unigrams (1,1) | max=10k | min_df=2",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "max_features": 10000,
+      "min_df": 2,
+      "cv_accuracy": 0.9729,
+      "cv_precision": 0.9746,
+      "cv_recall": 0.9524,
+      "cv_f1": 0.9633
+    },
+    {
+      "model_key": "multinomial_nb",
+      "model_name": "Multinomial Naive Bayes",
+      "config_name": "Unigrams + Bigrams (1,2) | max=15k | min_df=2",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "max_features": 15000,
+      "min_df": 2,
+      "cv_accuracy": 0.9751,
+      "cv_precision": 0.9779,
+      "cv_recall": 0.9549,
+      "cv_f1": 0.9662
+    },
+    {
+      "model_key": "multinomial_nb",
+      "model_name": "Multinomial Naive Bayes",
+      "config_name": "Unigrams + Bigrams (1,2) | max=25k | min_df=3",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "max_features": 25000,
+      "min_df": 3,
+      "cv_accuracy": 0.975,
+      "cv_precision": 0.9834,
+      "cv_recall": 0.9491,
+      "cv_f1": 0.9659
+    }
+  ]
+}

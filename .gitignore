@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment & secrets
+.env
+.env.*
+
+# Large raw datasets (keep data/README.md and data/.gitkeep)
+data/*.csv
+data/*.tsv
+data/*.zip
+data/*.parquet
+
+# Trained model binaries if exceeding repo limits (reproducible via train_model.py)
+# Uncomment if deploying without prebuilt artifacts:
+# models/*.joblib
+
+# Streamlit logs
+.streamlit/secrets.toml
